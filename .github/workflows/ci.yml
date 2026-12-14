@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  teste:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - name: Vet e testes
+        run: |
+          go vet ./...
+          go test ./...
+      - name: Demo determinística e gráfico byte a byte
+        run: |
+          chmod +x ./ara479
+          ./ara479 demo > /tmp/demo479.txt
+          grep -q "R\$ 25.279,03" /tmp/demo479.txt
+          cp assets/grafico.svg /tmp/grafico479-antes.svg
+          ./ara479 grafico
+          cmp assets/grafico.svg /tmp/grafico479-antes.svg
