@@ -1,0 +1,4 @@
+*.go linguist-language=Go
+*.py linguist-language=Python
+*.md linguist-documentation
+assets/*.svg linguist-generated

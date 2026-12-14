@@ -1,0 +1,4 @@
+#!/bin/sh
+# Lançador do ARA 479 Juros — roda a partir da pasta do projeto.
+cd "$(dirname "$0")" || exit 1
+exec go run . "$@"
