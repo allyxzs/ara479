@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f3e9c8"/>
+<line x1="0" y1="40" x2="820" y2="40" stroke="#b9c4a3" stroke-width="1"/>
+<line x1="0" y1="68" x2="820" y2="68" stroke="#b9c4a3" stroke-width="1"/>
+<line x1="0" y1="96" x2="820" y2="96" stroke="#b9c4a3" stroke-width="1"/>
+<line x1="0" y1="124" x2="820" y2="124" stroke="#b9c4a3" stroke-width="1"/>
+<line x1="0" y1="152" x2="820" y2="152" stroke="#b9c4a3" stroke-width="1"/>
+<line x1="0" y1="180" x2="820" y2="180" stroke="#b9c4a3" stroke-width="1"/>
+<line x1="0" y1="208" x2="820" y2="208" stroke="#b9c4a3" stroke-width="1"/>
+<line x1="0" y1="236" x2="820" y2="236" stroke="#b9c4a3" stroke-width="1"/>
+<line x1="0" y1="264" x2="820" y2="264" stroke="#b9c4a3" stroke-width="1"/>
+<line x1="0" y1="292" x2="820" y2="292" stroke="#b9c4a3" stroke-width="1"/>
+<line x1="0" y1="320" x2="820" y2="320" stroke="#b9c4a3" stroke-width="1"/>
+<line x1="0" y1="348" x2="820" y2="348" stroke="#b9c4a3" stroke-width="1"/>
+<line x1="0" y1="376" x2="820" y2="376" stroke="#b9c4a3" stroke-width="1"/>
+<line x1="0" y1="404" x2="820" y2="404" stroke="#b9c4a3" stroke-width="1"/>
+<line x1="0" y1="432" x2="820" y2="432" stroke="#b9c4a3" stroke-width="1"/>
+<line x1="64" y1="0" x2="64" y2="460" stroke="#c46a5a" stroke-width="2"/>
+<text x="90" y="42" font-family="Georgia,serif" font-size="24" fill="#1e3a5f">ARA 479 Juros — a caderneta em 24 meses</text>
+<text x="90" y="64" font-family="Courier New,monospace" font-size="13" fill="#5a4a2a">R$ 10.000,00 + R$ 500,00/mês a 0,80% · inflação 0,40%</text>
+<line x1="90" y1="390.0" x2="770" y2="390.0" stroke="#d8c99a" stroke-width="1"/>
+<text x="84" y="394.0" text-anchor="end" font-family="Courier New,monospace" font-size="11" fill="#5a4a2a">R$ 0,00</text>
+<line x1="90" y1="310.0" x2="770" y2="310.0" stroke="#d8c99a" stroke-width="1"/>
+<text x="84" y="314.0" text-anchor="end" font-family="Courier New,monospace" font-size="11" fill="#5a4a2a">R$ 6.825,34</text>
+<line x1="90" y1="230.0" x2="770" y2="230.0" stroke="#d8c99a" stroke-width="1"/>
+<text x="84" y="234.0" text-anchor="end" font-family="Courier New,monospace" font-size="11" fill="#5a4a2a">R$ 13.650,68</text>
+<line x1="90" y1="150.0" x2="770" y2="150.0" stroke="#d8c99a" stroke-width="1"/>
+<text x="84" y="154.0" text-anchor="end" font-family="Courier New,monospace" font-size="11" fill="#5a4a2a">R$ 20.476,01</text>
+<line x1="90" y1="70.0" x2="770" y2="70.0" stroke="#d8c99a" stroke-width="1"/>
+<text x="84" y="74.0" text-anchor="end" font-family="Courier New,monospace" font-size="11" fill="#5a4a2a">R$ 27.301,35</text>
+<text x="90.0" y="412" text-anchor="middle" font-family="Courier New,monospace" font-size="11" fill="#5a4a2a">mês 0</text>
+<text x="260.0" y="412" text-anchor="middle" font-family="Courier New,monospace" font-size="11" fill="#5a4a2a">mês 6</text>
+<text x="430.0" y="412" text-anchor="middle" font-family="Courier New,monospace" font-size="11" fill="#5a4a2a">mês 12</text>
+<text x="600.0" y="412" text-anchor="middle" font-family="Courier New,monospace" font-size="11" fill="#5a4a2a">mês 18</text>
+<text x="770.0" y="412" text-anchor="middle" font-family="Courier New,monospace" font-size="11" fill="#5a4a2a">mês 24</text>
+<polyline points="90.0,272.8 118.3,266.9 146.7,261.1 175.0,255.2 203.3,249.3 231.7,243.5 260.0,237.6 288.3,231.8 316.7,225.9 345.0,220.0 373.3,214.2 401.7,208.3 430.0,202.5 458.3,196.6 486.7,190.7 515.0,184.9 543.3,179.0 571.7,173.2 600.0,167.3 628.3,161.4 656.7,155.6 685.0,149.7 713.3,143.9 741.7,138.0 770.0,132.1" fill="none" stroke="#8a7a4a" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="90.0,272.8 118.3,266.5 146.7,260.2 175.0,253.9 203.3,247.6 231.7,241.2 260.0,234.9 288.3,228.6 316.7,222.3 345.0,216.0 373.3,209.7 401.7,203.3 430.0,197.0 458.3,190.7 486.7,184.3 515.0,178.0 543.3,171.6 571.7,165.3 600.0,158.9 628.3,152.6 656.7,146.2 685.0,139.9 713.3,133.5 741.7,127.1 770.0,120.8" fill="none" stroke="#7a3b8f" stroke-width="3"/>
+<polyline points="90.0,272.8 118.3,266.0 146.7,259.1 175.0,252.2 203.3,245.3 231.7,238.3 260.0,231.2 288.3,224.0 316.7,216.9 345.0,209.6 373.3,202.3 401.7,194.9 430.0,187.5 458.3,180.0 486.7,172.5 515.0,164.9 543.3,157.2 571.7,149.5 600.0,141.7 628.3,133.9 656.7,126.0 685.0,118.0 713.3,110.0 741.7,101.9 770.0,93.7" fill="none" stroke="#1e5c3a" stroke-width="3.5"/>
+<g transform="rotate(-8 690 110)"><rect x="596" y="82" width="188" height="56" rx="6" fill="none" stroke="#a33327" stroke-width="3"/><text x="690" y="106" text-anchor="middle" font-family="Courier New,monospace" font-size="15" font-weight="bold" fill="#a33327">SALDO R$ 25.279,03</text><text x="690" y="128" text-anchor="middle" font-family="Courier New,monospace" font-size="12" fill="#a33327">CONFERIDO · 479</text></g>
+<text x="90" y="440" font-family="Courier New,monospace" font-size="13" fill="#1e5c3a">— saldo nominal</text>
+<text x="290" y="440" font-family="Courier New,monospace" font-size="13" fill="#7a3b8f">— saldo real (sem inflação)</text>
+<text x="580" y="440" font-family="Courier New,monospace" font-size="13" fill="#8a7a4a">- - total aportado</text>
+</svg>
